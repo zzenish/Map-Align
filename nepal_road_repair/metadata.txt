@@ -1,0 +1,15 @@
+[general]
+name=Nepal Road Repair
+description=Align highway interiors with an ordered survey match. Export guarded routing edges. Explore faults, repairs and pending checks in an interactive map dock. Review shared nodes, reconcile OSM tags and test bridge repairs. Fit GalliMaps roads to RGB evidence, verify junctions and compare routing. Detect and align mapped roads in local satellite imagery with a tiny CPU network. Review topology and export an audited copy.
+about=Paired road edge detection and bounded curve fitting with offline OSM node checks and a separate bridge scenario. GPS consensus, OSM comparison, grade checks, switchback proposals, route controls, batch jobs and image-based road alignment plus offline road quality checks for connected linework. Includes real Nepal OSM samples, controlled faults, evidence-based corrections, case review and a GeoPackage export.
+version=4.4.0
+author=Chhatramani Yadav
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+supportsQt6=yes
+experimental=True
+deprecated=False
+category=Vector
+tags=GalliMaps,shapefile,survey,roads,network,topology,geometry,osm,nepal,routing,imagery,AI
+icon=icon.svg
+hasProcessingProvider=no
