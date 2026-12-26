@@ -1,0 +1,293 @@
+[
+  {
+    "site": "Pipal",
+    "sha256": "8e36d411f1e99346b35fa274cff230bc36dfb68842be07b90292769e19a65b88",
+    "utm": "EPSG:32645",
+    "edges": 313,
+    "km": 120.2568,
+    "components": 7,
+    "flags": {
+      "LEVEL_NODE": 1,
+      "ISLAND": 1
+    },
+    "automatic": 0,
+    "places": [
+      {
+        "code": "LEVEL_NODE",
+        "edges": [
+          "705027942_0",
+          "718322016_0",
+          "725813869_0"
+        ],
+        "lon": 85.9043318,
+        "lat": 27.2269275,
+        "note": "Mixed levels at a node. Check for a ramp or bridge approach."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "718799717_0"
+        ],
+        "lon": 85.9007478,
+        "lat": 27.2345532,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      }
+    ],
+    "practice": {
+      "findings": 8,
+      "applied": {
+        "NODE_DRIFT": "1304886568_0",
+        "UNDERSHOOT": "1124278858_0",
+        "OVERSHOOT": "1304886567_0",
+        "ID_BREAK": "1304886571_0",
+        "OFFSET": "183158512_0"
+      },
+      "remaining": 2,
+      "path_comparisons": 2668
+    }
+  },
+  {
+    "site": "Tansen",
+    "sha256": "fb2f5eb1cc28b20b485fd0fde5f0aa07103d328fee4c770ef0dbe857e1ea67ce",
+    "utm": "EPSG:32644",
+    "edges": 936,
+    "km": 208.0684,
+    "components": 13,
+    "flags": {
+      "LEVEL_NODE": 3,
+      "ISLAND": 5,
+      "CROSSING": 2
+    },
+    "automatic": 0,
+    "places": [
+      {
+        "code": "LEVEL_NODE",
+        "edges": [
+          "345055012_63",
+          "345749426_41",
+          "345749426_63"
+        ],
+        "lon": 83.5333658,
+        "lat": 27.8420255,
+        "note": "Mixed levels at a node. Check for a ramp or bridge approach."
+      },
+      {
+        "code": "LEVEL_NODE",
+        "edges": [
+          "345055012_0",
+          "345749426_3",
+          "345749426_6"
+        ],
+        "lon": 83.5369484,
+        "lat": 27.8430787,
+        "note": "Mixed levels at a node. Check for a ramp or bridge approach."
+      },
+      {
+        "code": "LEVEL_NODE",
+        "edges": [
+          "345055012_0",
+          "345055012_63",
+          "345683814_0"
+        ],
+        "lon": 83.5335731,
+        "lat": 27.8440483,
+        "note": "Mixed levels at a node. Check for a ramp or bridge approach."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "345300927_0"
+        ],
+        "lon": 83.5296613,
+        "lat": 27.8572861,
+        "note": "Component with 7 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1286791865_0"
+        ],
+        "lon": 83.5217008,
+        "lat": 27.865236,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1288254859_0"
+        ],
+        "lon": 83.5612092,
+        "lat": 27.8473313,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1288254856_0"
+        ],
+        "lon": 83.5544023,
+        "lat": 27.8426218,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "345300929_0"
+        ],
+        "lon": 83.5292159,
+        "lat": 27.8557775,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "CROSSING",
+        "edges": [
+          "335749843_63",
+          "348602970_0"
+        ],
+        "lon": 83.5251908,
+        "lat": 27.8602967,
+        "note": "Lines cross without a common graph node. Confirm a legal at-grade junction."
+      },
+      {
+        "code": "CROSSING",
+        "edges": [
+          "335749843_73",
+          "345107271_0"
+        ],
+        "lon": 83.5248282,
+        "lat": 27.8616792,
+        "note": "Lines cross without a common graph node. Confirm a legal at-grade junction."
+      }
+    ],
+    "practice": {
+      "findings": 18,
+      "applied": {
+        "NODE_DRIFT": "1104630236_0",
+        "OVERSHOOT": "1093553891_0",
+        "UNDERSHOOT": "1104630235_0",
+        "ID_BREAK": "1104630238_0",
+        "OFFSET": "61193229_113"
+      },
+      "remaining": 10,
+      "path_comparisons": 8406
+    }
+  },
+  {
+    "site": "Dhankuta",
+    "sha256": "b44ffd8f0331719c5d1eb14d7cba4e2c4dd4b6a0b9559769c6a769154a32cf02",
+    "utm": "EPSG:32645",
+    "edges": 299,
+    "km": 127.9392,
+    "components": 12,
+    "flags": {
+      "ISLAND": 4
+    },
+    "automatic": 0,
+    "places": [
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1034752829_0"
+        ],
+        "lon": 87.3453661,
+        "lat": 26.9861781,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1021821452_0"
+        ],
+        "lon": 87.3182684,
+        "lat": 27.0004869,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1029233160_0"
+        ],
+        "lon": 87.3350094,
+        "lat": 27.0079788,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1034758990_0"
+        ],
+        "lon": 87.344978,
+        "lat": 26.9860175,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      }
+    ],
+    "practice": {
+      "findings": 12,
+      "applied": {
+        "NODE_DRIFT": "1023826280_0",
+        "UNDERSHOOT": "1000548406_0",
+        "ID_BREAK": "1000548414_65",
+        "OFFSET": "1021821452_0",
+        "OVERSHOOT": "1023825931_0"
+      },
+      "remaining": 4,
+      "path_comparisons": 2556
+    }
+  },
+  {
+    "site": "Naubise",
+    "sha256": "e8577f8dc86ef55e12013685c06bf043fbe486f227e71a42316deb0c309780f8",
+    "utm": "EPSG:32645",
+    "edges": 581,
+    "km": 159.493,
+    "components": 18,
+    "flags": {
+      "LEVEL_NODE": 1,
+      "ISLAND": 2
+    },
+    "automatic": 0,
+    "places": [
+      {
+        "code": "LEVEL_NODE",
+        "edges": [
+          "1119321089_1",
+          "1119321090_0",
+          "341034537_0"
+        ],
+        "lon": 85.1360753,
+        "lat": 27.7356321,
+        "note": "Mixed levels at a node. Check for a ramp or bridge approach."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "341005818_0"
+        ],
+        "lon": 85.1237297,
+        "lat": 27.6937059,
+        "note": "Component with 14 edge(s) outside the largest component. Check the extract boundary and access."
+      },
+      {
+        "code": "ISLAND",
+        "edges": [
+          "1495044525_0"
+        ],
+        "lon": 85.1264307,
+        "lat": 27.7403178,
+        "note": "Component with 1 edge(s) outside the largest component. Check the extract boundary and access."
+      }
+    ],
+    "practice": {
+      "findings": 9,
+      "applied": {
+        "NODE_DRIFT": "1033792224_38",
+        "UNDERSHOOT": "1033792224_14",
+        "ID_BREAK": "1033792224_30",
+        "OFFSET": "1033792224_41",
+        "OVERSHOOT": "341343389_0"
+      },
+      "remaining": 3,
+      "path_comparisons": 4706
+    }
+  }
+]
