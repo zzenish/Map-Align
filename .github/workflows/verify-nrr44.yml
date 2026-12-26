@@ -1,0 +1,31 @@
+name: Verify Nepal Road Repair 4.4.0 transfer
+on:
+  push:
+    branches: [transfer-nrr44-c3204fc9]
+    paths: ['.github/workflows/verify-nrr44.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.repository == 'chhatramani01/Map-Align'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble the tested package and check the complete source tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive=Nepal_Road_Repair_4.4.0.zip
+          cat installer.00 installer.01 installer.02 > "$archive"
+          echo "c3204fc97dff2351052d450e08137f8b7274c3eb1b73b9c67f79f5e421593980  $archive" | sha256sum -c -
+          unzip -oq "$archive"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/verified-index"
+          git read-tree --empty
+          git add -- "$archive" nepal_road_repair
+          test "$(git ls-files | wc -l)" -eq 65
+          test "$(git write-tree)" = "e4c7432ed554759fb147424a36844a5b64cce811"
+          unset GIT_INDEX_FILE
+          git add -- "$archive" nepal_road_repair
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Verify the installer and extracted files in the private transfer branch'
+          git push origin HEAD:refs/heads/transfer-nrr44-c3204fc9
