@@ -1,0 +1,56 @@
+DATA NOTICE  |  Nepal Road Repair 4.0.0
+
+© OpenStreetMap contributors. Source attribution and licensing
+https://www.openstreetmap.org/copyright
+
+The OSM road extracts and modified OSM exercise databases are made available under the Open Database License (ODbL) 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Source provider
+https://download.geofabrik.de/asia/nepal.html
+Downloaded input
+https://download.geofabrik.de/asia/nepal/nepal-261223.osm.pbf
+Header replication timestamp  2026-12-23T21:21:27Z
+File size  415586645 bytes
+MD5 as published by Geofabrik and checked after download
+8349472d38304e56f9118612c1280d40
+
+Each GeoJSON contains a local extract in longitude, latitude, WGS 84.
+Name              Centre lon    Centre lat    Approx. half-width
+Pipal Bhanjyan    85.9320214    27.2614453    4.0 km
+Tansen            83.5469084    27.8663660    2.9 km
+Dhankuta          87.3451034    26.9825083    3.1 km
+Naubise           85.1517512    27.7170972    3.0 km
+
+The ordinary samples retain original road nodes and are not raw PBFs. Selected highway classes were filtered, cropped to runs of original nodes within a rectangle, and split at shared nodes and barrier/ford nodes. Short remnants with fewer than two distinct coordinates were excluded. The extractor uses a 0.20 degree first-node prefilter. Very long ways starting outside it and road fragments crossing the window without two interior nodes can be absent. Only selected tags are copied. The edge_id is the OSM way ID plus the first node index within that way. A boundary flag marks truncated ends. Source node IDs are strings. Turn restriction relations, traffic rules and navigation routing profiles are not modelled. See tests/extract_osm.py for the exact selection.
+
+The exercises.gpkg file includes four OSM-derived modified extracts with deliberately inserted faults for training. Their single reference rows are the original OSM geometries for the offset tests. They are not independent surveys. The field rr_join records known training decisions. The junctions and junctions_ref layers are entirely synthetic. known_faults.json identifies the altered cases. Exercises are never for navigation or upstream submission.
+
+The test output GeoPackages, JSON, CSV and project derived from these OSM extracts carry the same data attribution and ODbL licence. Keep the source notice with any copy. Plugin code is separately licensed under GPL-3.0-or-later. Independent software. No endorsement by GalliMaps, Geofabrik, QGIS or OpenStreetMap is implied.
+
+SATELLITE AI
+North.geojson is a further OSM extract of 3 roads intersecting a 15 m buffer of North.tif. It uses the same Geofabrik source and ODbL terms. First cropped at 85.5181 E, 27.748 N with a 2.25 km half-width. North is a crop label, not an official place name.
+
+North.tif is an RGB display crop of WorldView-3 imagery © 2015 DigitalGlobe, Inc., 27 April 2015, via contributors of Open Imagery Network, OpenAerialMap.
+https://oin-hotosm-temp.s3.amazonaws.com/14/0/55bf966a2b67227a79b4f45f.tif
+Window x=0 y=500 width=1550 height=1250. RGB scaled to Byte from [157,396], [178,530] and [74,400]. Original CRS preserved.
+The classifier uses hand-marked profiles and background strips from the Bandipur, Tanahu aerial survey by Subash Gurung, 5 October 2020. The training raster was reduced from 6 cm to approximately 40 cm and the model uses colour augmentation and synthetic profiles.
+https://oin-hotosm-temp.s3.us-east-1.amazonaws.com/65ca69ee8931500001717e74/0/65ca69ee8931500001717e75.tif
+Images credited to contributors of Open Imagery Network under the OpenAerialMap licence notice, CC BY 4.0.
+https://openaerialmap.org/legal/
+https://creativecommons.org/licenses/by/4.0/
+Retain source credits. Historical archive test imagery carries no assurance of current road position. Check applicable rights on your own deployment data.
+
+ARANIKO DEMOS
+Highway.geojson and Highway_2016.geojson are clipped and split road line extracts. The 2016 Geofabrik file is dated 1 January 2016.
+https://download.geofabrik.de/asia/nepal/nepal-160101.osm.pbf
+Highway_gps.geojson uses public ordered OSM track fragments with journey grouping, endpoint trimming, splitting, filtering and removal of names and timestamps. These GPS and vector datasets and derived databases are © OpenStreetMap contributors under ODbL 1.0 as above.
+https://api.openstreetmap.org/api/0.6/trackpoints?bbox=85.47652,27.63387,85.49139,27.64306&page=0
+Highway.tif is an RGB display crop of WorldView-3 imagery © 2015 DigitalGlobe, Inc., 27 April 2015 via contributors of Open Imagery Network, CC BY 4.0 as above.
+https://oin-hotosm-temp.s3.amazonaws.com/14/0/55bf966b2b67227a79b4f4b9.tif
+Window x=1720 y=390 width=3550 height=2350. Both *_scores.tif files are 2 m directional model responses derived from the corresponding RGB crop.
+
+GALLIMAPS WORKFLOW • BAITADI
+baitadi_osm.json contains selected public OpenStreetMap data only. © OpenStreetMap contributors, ODbL 1.0. Extracted from Geofabrik nepal-261223.osm.pbf above. Selected 244 regional ways with their local node references, positions and selected tags, for offline junction and link checks. These are historical observations. Keep attribution and relevant database terms with derived data. No client shapefiles, fitted geometries or precomputed repair decisions are included.
+
+Version 4.2 refreshes selected Baitadi way tags from this same OSM extract. The public way IDs and node sequences are unchanged. The test in tests/refresh_tags.py checks the sequences and replaces selected tags locally. No private survey replaces the public roads.
